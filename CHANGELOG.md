@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.1] - 2026-12-01
+
+- **The catalogue texts:** a short description for the catalogue card; what the addon does in server and client mode
+  as the card's note, and the technical account (port, address ranges, the API scope) behind *Details* and in the
+  install question (openccu-lite 2.0.0 and newer).
+- **Corrected:** the description no longer says the addon makes no outgoing connections. That holds for the server
+  mode only; in the client mode the addon makes exactly one, to the imported WireGuard server. The readmes say so too.
+- The links and the release source point at the `openccu-lite` organisation on GitHub.
+
 ## [0.2.0] - 2026-10-30
 
 - **Client mode:** this system connects out to a WireGuard server elsewhere - a VPS, a router with a WireGuard server,

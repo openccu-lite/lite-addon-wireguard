@@ -32,8 +32,9 @@ Webserver weiterreicht, so dass das System die Tunnel-Adresse des Geräts sieht 
 - **Die Seite sagt, was fehlt:** der UDP-Port in der Firewall geschlossen (der Schalter ist auf der Addons-Seite unter
   diesem Addon), kein Endpunkt gesetzt, die Backups des Systems unverschlüsselt (der private Schlüssel des Servers steckt
   darin – wer ein Backup liest, kann sich Ihren Geräten gegenüber als dieses System ausgeben).
-- **Keine ausgehenden Verbindungen.** Das Addon lauscht auf einem UDP-Port und antwortet; es wählt nirgendwohin, prüft
-  nichts im Internet und meldet nichts.
+- **Keine ausgehenden Verbindungen im Server-Modus.** Das Addon lauscht auf einem UDP-Port und antwortet; es wählt
+  nirgendwohin, prüft nichts im Internet und meldet nichts. Im Client-Modus baut es genau eine ausgehende Verbindung
+  auf: zu dem WireGuard-Server, dessen Konfiguration Sie importiert haben.
 
 ![Neues Gerät](docs/screenshots/02-neues-geraet.png)
 

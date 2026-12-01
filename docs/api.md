@@ -28,8 +28,8 @@ a preshared key; the private key of a device made on the system is in the answer
 
 - `GET /api/auth/v1/state` with its token (the scopes), `GET /api/system/v1/firewall` (whether the UDP port is open),
   `GET /api/system/v1/warnings` (`backup-unencrypted`) and `GET /api/system/v1/network` (the system's name and
-  addresses) - all `system:read`, all read-only, for the page's banners and hints. Nothing else; the addon makes no
-  outgoing connection.
+  addresses) - all `system:read`, all read-only, for the page's banners and hints. Nothing else; in the server mode the
+  addon makes no other outgoing connection, in the client mode exactly one more: the tunnel to the imported server.
 - The web server, through its ingress socket `/run/lighttpd-addons/wireguard/proxy.sock`: every TCP connection a
   device opens to the system's tunnel address on port 80 is forwarded there with a PROXY protocol v2 header that
   names the device's tunnel address, so the system sees the device as the client.

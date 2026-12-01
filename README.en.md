@@ -31,8 +31,9 @@ ingress**, so the system sees the device's tunnel address and not the loopback.
 - **The page says what is missing:** the UDP port closed on the firewall (the switch is on the Addons page under this
   addon), no endpoint set, the system's backups unencrypted (the server's private key is in them - whoever reads a
   backup can impersonate this system to your devices).
-- **No outgoing connections.** The addon listens on one UDP port and answers; it dials nowhere, checks nothing on the
-  internet and reports nothing.
+- **No outgoing connections in the server mode.** The addon listens on one UDP port and answers; it dials nowhere,
+  checks nothing on the internet and reports nothing. In the client mode it makes exactly one outgoing connection: to
+  the WireGuard server whose configuration you imported.
 
 ![New device](docs/screenshots/02-neues-geraet.png)
 
